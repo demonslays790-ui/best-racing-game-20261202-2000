@@ -15,9 +15,9 @@ export const WORLD = { width: 3400, height: 2400 };
 // below it); the right end is a hairpin, the top is a fast sweeper, the
 // left side is an S-bend. Start/finish is on the bottom straight.
 export const TRACK_POINTS = [
-  [196, 1827], [998, 1834], [1824, 1791], [2532, 1726], [3063, 1478],
-  [3181, 1046], [2886, 668], [2355, 473], [1706, 376], [1057, 430],
-  [526, 614], [208, 938], [149, 1316], [172, 1596],
+  [998, 1834], [1824, 1791], [2532, 1726], [3063, 1478], [3181, 1046],
+  [2886, 668], [2355, 473], [1706, 376], [1057, 430], [526, 614],
+  [208, 938], [149, 1316], [172, 1596], [196, 1827],
 ];
 export const TRACK_HALF_WIDTH = 100;
 export const TRACK_SAMPLES = 1400;

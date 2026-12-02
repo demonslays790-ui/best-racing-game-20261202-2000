@@ -277,6 +277,8 @@ export function createWorld(random) {
     const playerDoneLongAgo = state.playerFinished && state.raceTime > state.playerFinishTime + 25;
     if (allDone || playerDoneLongAgo) {
       state.screen = SCREEN_FINISH;
+      state.message = '';
+      state.messageTimer = 0;
       state.results = [...state.cars].sort((a, b) => (a.finishTime || Infinity) - (b.finishTime || Infinity));
     }
   }
